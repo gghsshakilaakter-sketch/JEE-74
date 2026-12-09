@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        let n1 =Number( prompt("Enter first number"));
+        let n2 =Number( prompt("Enter second number"));
+        let n3 =Number( prompt("Enter third number"));
+
+        let minNumber = 0;
+
+        if (n3 < n1 && n3 < n2) {
+            minNumber = n3;
+        }
+
+        else if (n2 < n1 && n2 < n3) {
+            minNumber = n2;
+        }
+
+        else {
+            minNumber = n1;
+        }
+            
+            document.write("Min number is " + minNumber);
+
+    </script>
+</body>
+</html>
