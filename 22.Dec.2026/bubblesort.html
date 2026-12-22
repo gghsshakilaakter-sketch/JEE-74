@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Sort</title>
+</head>
+<body>
+    
+    <script>
+
+        let numbers = ["Jamiul", "Riaz", "Dostogir", "Aminul", "Moudud", "Smrity"];  //length=6, index=5, mother steps=4
+        for (let i=0; i < numbers.length - 1; i++) {   //mother step
+
+
+            //document.write("mother step" + (i+1)+ "<br>");
+
+            for (let j = 0; j < numbers.length - 1 - i; j++) {
+                if (numbers[j] > numbers[j+1]) {
+
+                    //document.write("child step" + (j+1) + "<br>")
+
+                    let temp = numbers[j];
+                    numbers[j] = numbers[j+1];
+                    numbers[j+1] = temp;
+                }
+            }
+        }
+
+
+        document.write(numbers);
+
+
+    </script>
+</body>
+</html>
